@@ -4,7 +4,11 @@
 
 给跨境卖家的 8 款开源客户端，覆盖 9 项业务。可放入支持 `SKILL.md` 的助手，也可以直接运行 Python 脚本。**不想安装？** 打开在线工具箱，选一个问题，先看免费模拟结果。
 
-> 比如：还有 ¥600 预算，两个渠道共卖一款水杯，要全部投完吗？在「智能推广」的虚构示例中，系统建议试投 ¥320、保留 ¥280。它只生成供人审核的方案，不会操作广告账户、发布内容或花广告费。
+> **[¥600 推广预算，为什么只建议投 ¥320？](https://github.com/LeeQiren11/sea-ecom-skills/discussions/1)**
+>
+> TikTok Shop 和 Shopee 共用 65 件水杯，预留 40 件给自然订单后，两个渠道合计只剩 25 件可推广。这个模拟案例建议试投 ¥320，保留 ¥280。工具只给建议，不会自动投放或支付广告费。
+>
+> [查看免费模拟结果](https://ecom-data-skill-api.onrender.com/skills?utm_source=github&utm_medium=organic&utm_campaign=budget600&utm_content=readme_v1) · [看预算明细，参与讨论](https://github.com/LeeQiren11/sea-ecom-skills/discussions/1)
 
 ## 按问题选工具
 

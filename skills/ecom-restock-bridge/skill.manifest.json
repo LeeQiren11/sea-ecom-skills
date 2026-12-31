@@ -1,0 +1,98 @@
+{
+  "slug": "ecom-restock-bridge",
+  "name": "断货与补货推演",
+  "version": "1.0.0",
+  "description": "对比按时、延迟到货的缺口，拆开紧急调拨和整箱采购量。",
+  "entrypoint": "scripts/run.py",
+  "min_api_version": "1.16.0",
+  "status": "ready",
+  "local_only": false,
+  "endpoint": [
+    "/v1/restock/plan"
+  ],
+  "runtime": "python>=3.10",
+  "credits_per_batch": 1,
+  "max_batch_size": 500,
+  "timestamp": false,
+  "options": {
+    "cover": 7,
+    "delay": 3
+  },
+  "fields": {
+    "pool": [
+      "库存池",
+      "仓库",
+      "warehouse",
+      "kho"
+    ],
+    "sku": [
+      "商品编码",
+      "seller_sku",
+      "mã sku"
+    ],
+    "on_hand": [
+      "合格实存",
+      "实物库存",
+      "tồn kho thực tế"
+    ],
+    "reserved": [
+      "已占用",
+      "预占",
+      "committed"
+    ],
+    "sales": [
+      "窗口销量",
+      "销量",
+      "units_sold",
+      "đã bán"
+    ],
+    "in_stock_days": [
+      "有货天数",
+      "有效销售天数"
+    ],
+    "lead_days": [
+      "采购交期",
+      "采购天数",
+      "lead_time"
+    ],
+    "arrivals": [
+      "在途",
+      "在途批次",
+      "inbound"
+    ],
+    "campaign_start": [
+      "活动开始"
+    ],
+    "campaign_end": [
+      "活动结束"
+    ],
+    "multiplier": [
+      "活动倍率"
+    ],
+    "case_pack": [
+      "箱规",
+      "箱入数"
+    ],
+    "moq": [
+      "起订量"
+    ],
+    "safety": [
+      "安全库存件数",
+      "安全库存"
+    ],
+    "extra_delay": [
+      "晚到天数",
+      "延误天数"
+    ]
+  },
+  "auto_publish": false,
+  "auto_spend": false,
+  "required_files": [
+    "SKILL.md",
+    "assets/demo.json",
+    "references/fields.md",
+    "scripts/ecom_client.py",
+    "scripts/ops_input.py",
+    "scripts/run.py"
+  ]
+}

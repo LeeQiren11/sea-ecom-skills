@@ -1,0 +1,7 @@
+[
+  {"pool":"HCM","sku":"TEE","on_hand":35,"reserved":5,"sales":70,"in_stock_days":7,"lead_days":5,"arrivals":"2027-01-02:20","case_pack":12,"moq":24,"safety":6},
+  {"pool":"HCM","sku":"BAG","on_hand":18,"reserved":3,"sales":35,"in_stock_days":7,"lead_days":5,"arrivals":"2027-01-05:50","case_pack":6,"moq":12,"safety":4,"campaign_start":"2027-01-01","campaign_end":"2027-01-02","multiplier":2},
+  {"pool":"HAN","sku":"CUP","on_hand":65,"reserved":0,"sales":14,"in_stock_days":7,"lead_days":3,"arrivals":[],"safety":5,"moq":1,"case_pack":6},
+  {"pool":"HAN","sku":"BOX","on_hand":32,"reserved":0,"sales":21,"in_stock_days":7,"lead_days":3,"arrivals":[],"safety":4,"moq":1,"case_pack":1},
+  {"pool":"HAN","sku":"NEW","on_hand":12,"reserved":0,"sales":0,"in_stock_days":4,"lead_days":7,"arrivals":[]}
+]

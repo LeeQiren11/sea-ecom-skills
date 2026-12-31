@@ -1,0 +1,83 @@
+{
+  "slug": "ecom-return-desk",
+  "name": "售后举证交接",
+  "version": "1.0.0",
+  "description": "倒排取证起点，区分后台必需资料与建议项，分配跟进岗位。",
+  "entrypoint": "scripts/run.py",
+  "min_api_version": "1.16.0",
+  "status": "ready",
+  "local_only": false,
+  "endpoint": [
+    "/v1/returns/triage"
+  ],
+  "runtime": "python>=3.10",
+  "credits_per_batch": 1,
+  "max_batch_size": 500,
+  "timestamp": true,
+  "options": {
+    "prep": 60
+  },
+  "fields": {
+    "shop": [
+      "店铺",
+      "店铺代号",
+      "gian hàng"
+    ],
+    "case": [
+      "售后单号",
+      "case_id",
+      "return_id",
+      "mã trả hàng"
+    ],
+    "stage": [
+      "节点",
+      "售后节点",
+      "giai đoạn"
+    ],
+    "due": [
+      "平台截止",
+      "处理截止",
+      "deadline",
+      "hạn xử lý"
+    ],
+    "reason": [
+      "原因",
+      "原因码",
+      "lý do"
+    ],
+    "have": [
+      "已有凭证",
+      "evidence"
+    ],
+    "required": [
+      "后台要求",
+      "required_evidence"
+    ],
+    "amount": [
+      "争议金额",
+      "申请金额",
+      "amount_at_issue"
+    ],
+    "currency": [
+      "币种",
+      "tiền tệ"
+    ],
+    "sku": [
+      "商品编码"
+    ],
+    "prep_min": [
+      "准备分钟",
+      "取证分钟"
+    ]
+  },
+  "auto_publish": false,
+  "auto_spend": false,
+  "required_files": [
+    "SKILL.md",
+    "assets/demo.json",
+    "references/fields.md",
+    "scripts/ecom_client.py",
+    "scripts/ops_input.py",
+    "scripts/run.py"
+  ]
+}

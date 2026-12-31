@@ -1,0 +1,18 @@
+{
+  "slug": "ecom-profit-calc",
+  "name": "Ecom Profit Calc",
+  "version": "1.0.1",
+  "description": "Batch SKU profit / margin / breakeven calculation from a CSV or JSON sheet (price, cost, shipping, platform commission, payment fee, ad cost), with FX normalization and idempotent batching.",
+  "endpoint": [
+    "/v1/profit/calc"
+  ],
+  "min_api_version": "1.15.0",
+  "status": "ready",
+  "max_batch_size": 50,
+  "credits_per_batch": 1,
+  "entrypoint": "scripts/ecom_profit.py",
+  "required_files": [
+    "SKILL.md",
+    "scripts/ecom_profit.py"
+  ]
+}

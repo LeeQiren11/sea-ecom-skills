@@ -1,0 +1,96 @@
+{
+  "slug": "ecom-ad-reality",
+  "name": "广告增量复盘",
+  "version": "1.0.0",
+  "description": "扣除自然销量，从两种基线估算增量贡献，分辨归因未成熟的计划。",
+  "entrypoint": "scripts/run.py",
+  "min_api_version": "1.16.0",
+  "status": "ready",
+  "local_only": false,
+  "endpoint": [
+    "/v1/ads/review"
+  ],
+  "runtime": "python>=3.10",
+  "credits_per_batch": 1,
+  "max_batch_size": 500,
+  "timestamp": false,
+  "options": {
+    "min_units": 10
+  },
+  "fields": {
+    "shop": [
+      "店铺",
+      "gian hàng"
+    ],
+    "campaign": [
+      "计划",
+      "广告计划",
+      "campaign_id",
+      "chiến dịch"
+    ],
+    "sku": [
+      "商品编码",
+      "seller_sku"
+    ],
+    "currency": [
+      "币种",
+      "tiền tệ"
+    ],
+    "spend": [
+      "广告花费",
+      "花费",
+      "ad_spend",
+      "chi phí"
+    ],
+    "reported_revenue": [
+      "报表收入",
+      "gross_revenue",
+      "doanh thu báo cáo"
+    ],
+    "units": [
+      "同期实售件数",
+      "净销量",
+      "net_units"
+    ],
+    "unit_contribution": [
+      "广告前单件贡献",
+      "margin_before_ads"
+    ],
+    "after_sale_loss": [
+      "额外售后损失",
+      "return_loss"
+    ],
+    "organic_low": [
+      "自然销量下界",
+      "基线下界"
+    ],
+    "organic_high": [
+      "自然销量上界",
+      "基线上界"
+    ],
+    "basis": [
+      "归因口径",
+      "attribution"
+    ],
+    "mature_on": [
+      "归因成熟日",
+      "数据齐备日"
+    ],
+    "start": [
+      "开始日期"
+    ],
+    "end": [
+      "结束日期"
+    ]
+  },
+  "auto_publish": false,
+  "auto_spend": false,
+  "required_files": [
+    "SKILL.md",
+    "assets/demo.json",
+    "references/fields.md",
+    "scripts/ecom_client.py",
+    "scripts/ops_input.py",
+    "scripts/run.py"
+  ]
+}

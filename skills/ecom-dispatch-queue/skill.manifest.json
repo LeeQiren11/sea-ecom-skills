@@ -1,0 +1,80 @@
+{
+  "slug": "ecom-dispatch-queue",
+  "name": "发货截单排程",
+  "version": "1.0.0",
+  "description": "按仓库排打包顺序，找出待首扫包裹，估算临时增台的效果。",
+  "entrypoint": "scripts/run.py",
+  "min_api_version": "1.16.0",
+  "status": "ready",
+  "local_only": false,
+  "endpoint": [
+    "/v1/dispatch/queue"
+  ],
+  "runtime": "python>=3.10",
+  "credits_per_batch": 1,
+  "max_batch_size": 500,
+  "timestamp": true,
+  "options": {
+    "workers": 1,
+    "minutes": 5,
+    "buffer": 10
+  },
+  "fields": {
+    "shop": [
+      "店铺",
+      "店铺代号",
+      "shop name",
+      "gian hàng"
+    ],
+    "warehouse": [
+      "仓库",
+      "kho"
+    ],
+    "order": [
+      "订单号",
+      "order_id",
+      "order_sn",
+      "mã đơn hàng"
+    ],
+    "parcel": [
+      "包裹号",
+      "package_id"
+    ],
+    "status": [
+      "状态",
+      "订单状态",
+      "order_status",
+      "trạng thái"
+    ],
+    "ship_by": [
+      "发货截止",
+      "发货截止时间",
+      "ship_by_time",
+      "dispatch_deadline",
+      "hạn giao hàng"
+    ],
+    "pickup_by": [
+      "末班交接",
+      "揽收截止",
+      "pickup_cutoff"
+    ],
+    "minutes": [
+      "打包分钟",
+      "pack_min"
+    ],
+    "buffer": [
+      "交接缓冲分钟",
+      "handover_minutes"
+    ]
+  },
+  "auto_publish": false,
+  "auto_spend": false,
+  "required_files": [
+    "SKILL.md",
+    "assets/demo.json",
+    "references/fields.md",
+    "scripts/ecom_client.py",
+    "scripts/ops_input.py",
+    "scripts/run.py"
+  ]
+}

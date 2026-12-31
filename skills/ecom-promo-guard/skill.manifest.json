@@ -1,0 +1,18 @@
+{
+  "slug": "ecom-promo-guard",
+  "name": "Ecom Promo Guard",
+  "version": "1.0.1",
+  "description": "Evaluate seller-funded product discounts, shop and platform coupons, tiered reductions and affiliate fees for expected loss, payout and margin.",
+  "endpoint": [
+    "/v1/promo/audit"
+  ],
+  "min_api_version": "1.15.0",
+  "status": "ready",
+  "max_batch_size": 50,
+  "credits_per_batch": 1,
+  "entrypoint": "scripts/ecom_promo_guard.py",
+  "required_files": [
+    "SKILL.md",
+    "scripts/ecom_promo_guard.py"
+  ]
+}

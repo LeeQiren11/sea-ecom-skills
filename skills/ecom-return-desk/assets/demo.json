@@ -1,0 +1,6 @@
+[
+  {"shop":"VN-A","case":"R01","sku":"BAG","stage":"举证","due":"2026-12-31T15:40+07:00","reason":"少件","required":["pack","weight"],"have":["pack","pick"],"prep_min":60,"amount":280000,"currency":"VND"},
+  {"shop":"VN-A","case":"R02","sku":"BAG","stage":"初审","due":"2026-12-31T18:30+07:00","reason":"少件","have":["pick"],"amount":160000,"currency":"VND"},
+  {"shop":"VN-B","case":"R03","sku":"CUP","stage":"申诉","due":"2026-12-31T16:10+07:00","reason":"退回空包","required":"open|label","have":"weight|decision|open|label","amount":16,"currency":"USD"},
+  {"shop":"VN-B","case":"R04","stage":"已结案"}
+]

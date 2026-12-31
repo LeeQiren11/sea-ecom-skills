@@ -1,0 +1,8 @@
+[
+  {"shop":"VN-A","warehouse":"HCM","order":"A01","status":"待打包","ship_by":"2026-12-31T15:45+07:00","pickup_by":"2026-12-31T15:20+07:00","minutes":8},
+  {"shop":"VN-B","warehouse":"HCM","order":"B01","status":"待打包","ship_by":"2026-12-31T16:25+08:00","minutes":9},
+  {"shop":"VN-A","warehouse":"HCM","order":"A03","status":"待揽收","ship_by":"2026-12-31T15:08+07:00"},
+  {"shop":"VN-A","warehouse":"HCM","order":"A04","status":"待发货","ship_by":"2026-12-31T14:58+07:00"},
+  {"shop":"VN-B","warehouse":"HCM","order":"B02","status":"已取消"},
+  {"shop":"VN-C","warehouse":"HAN","order":"C01","status":"待打包","ship_by":"2026-12-31T16:30+07:00","minutes":6}
+]

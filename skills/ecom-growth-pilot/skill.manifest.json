@@ -1,0 +1,190 @@
+{
+  "slug": "ecom-growth-pilot",
+  "name": "智能推广副驾驶",
+  "version": "1.0.0",
+  "description": "对比跨渠道试投金额、共享库存与仓库余量；给出可复核的 A/B 素材。",
+  "entrypoint": "scripts/run.py",
+  "min_api_version": "1.16.0",
+  "status": "ready",
+  "local_only": false,
+  "endpoint": [
+    "/v1/growth/plan"
+  ],
+  "runtime": "python>=3.10",
+  "credits_per_batch": 1,
+  "max_batch_size": 500,
+  "timestamp": false,
+  "options": {
+    "organic": false,
+    "budget": null,
+    "currency": null,
+    "step": null,
+    "buffer_pct": "20",
+    "days": 7,
+    "lag": 3
+  },
+  "fields": {
+    "shop": [
+      "店铺",
+      "gian hàng"
+    ],
+    "campaign": [
+      "计划",
+      "campaign_id",
+      "chiến dịch"
+    ],
+    "sku": [
+      "商品编码",
+      "seller_sku"
+    ],
+    "pool": [
+      "库存池"
+    ],
+    "warehouse": [
+      "仓库",
+      "kho"
+    ],
+    "channel": [
+      "渠道",
+      "kênh"
+    ],
+    "currency": [
+      "币种"
+    ],
+    "unit_contribution": [
+      "广告前单件贡献"
+    ],
+    "available": [
+      "可售件数"
+    ],
+    "protect": [
+      "保留件数"
+    ],
+    "capacity": [
+      "仓库剩余产能"
+    ],
+    "cap": [
+      "计划试投上限"
+    ],
+    "minimum": [
+      "最低测试预算"
+    ],
+    "cpa_low": [
+      "增量单件成本下界"
+    ],
+    "cpa_high": [
+      "增量单件成本上界"
+    ],
+    "evidence": [
+      "依据"
+    ],
+    "fulfillment": [
+      "履约状态"
+    ],
+    "proof_ok": [
+      "卖点已核实"
+    ],
+    "product": [
+      "产品"
+    ],
+    "scene": [
+      "使用场景"
+    ],
+    "fact": [
+      "可证实卖点"
+    ],
+    "language": [
+      "文案语言"
+    ],
+    "last_spend": [
+      "上轮花费"
+    ],
+    "last_lift": [
+      "上轮增量件数下界"
+    ],
+    "mature_on": [
+      "上轮成熟日"
+    ],
+    "angle": [
+      "形式"
+    ],
+    "views": [
+      "展示次数"
+    ],
+    "clicks": [
+      "点击次数"
+    ],
+    "buyers": [
+      "成交点击数"
+    ],
+    "prior_views": [
+      "基准展示次数"
+    ],
+    "prior_clicks": [
+      "基准点击次数"
+    ],
+    "prior_buyers": [
+      "基准成交点击数"
+    ]
+  },
+  "auto_publish": false,
+  "auto_spend": false,
+  "required_files": [
+    "SKILL.md",
+    "assets/demo.json",
+    "references/fields.md",
+    "scripts/ecom_client.py",
+    "scripts/ops_input.py",
+    "scripts/run.py"
+  ],
+  "report_fields": {
+    "ads": {
+      "items": [
+        "shop",
+        "campaign",
+        "sku",
+        "currency",
+        "status",
+        "hold_growth",
+        "units",
+        "organic_high",
+        "organic_low",
+        "spend",
+        "unit_contribution",
+        "after_sale_loss"
+      ]
+    },
+    "stock": {
+      "items": [
+        "pool",
+        "sku",
+        "available_now",
+        "hold_growth",
+        "protect_by_day_without_receipts"
+      ]
+    },
+    "dispatch": {
+      "items": [
+        "warehouse",
+        "action"
+      ],
+      "warehouses": [
+        "warehouse",
+        "at_risk"
+      ]
+    },
+    "returns": {
+      "items": [
+        "shop",
+        "sku",
+        "reason"
+      ],
+      "repeated_reasons": [
+        "shop",
+        "sku",
+        "reason",
+        "cases"
+      ]
+    }
+  }
+}

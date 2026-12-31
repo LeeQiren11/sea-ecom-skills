@@ -1,0 +1,7 @@
+[
+  {"shop":"VN-A","campaign":"GMV-01","sku":"TEE","currency":"CNY","basis":"gmv_max","start":"2026-12-16","end":"2026-12-22","mature_on":"2026-12-29","spend":200,"reported_revenue":1000,"units":20,"unit_contribution":16,"after_sale_loss":10,"organic_low":10,"organic_high":15},
+  {"shop":"VN-C","campaign":"SHORT-01","sku":"CUP","currency":"CNY","basis":"blended","start":"2026-12-16","end":"2026-12-22","mature_on":"2026-12-29","spend":180,"reported_revenue":2100,"units":30,"unit_contribution":42,"after_sale_loss":12,"organic_low":12,"organic_high":20},
+  {"shop":"VN-D","campaign":"SEARCH-01","sku":"CUP","currency":"CNY","basis":"paid","start":"2026-12-16","end":"2026-12-22","mature_on":"2026-12-29","spend":144,"reported_revenue":900,"units":25,"unit_contribution":36,"after_sale_loss":0,"organic_low":10,"organic_high":17},
+  {"shop":"VN-C","campaign":"SEARCH-02","sku":"BOX","currency":"CNY","basis":"paid","start":"2026-12-16","end":"2026-12-22","mature_on":"2026-12-29","spend":225,"reported_revenue":1400,"units":24,"unit_contribution":41,"after_sale_loss":15,"organic_low":10,"organic_high":14},
+  {"shop":"VN-A","campaign":"CLIP-02","sku":"BAG","currency":"CNY","basis":"gmv_max","start":"2026-12-23","end":"2026-12-29","mature_on":"2027-01-05","spend":48,"reported_revenue":440,"units":11,"unit_contribution":28,"after_sale_loss":8}
+]

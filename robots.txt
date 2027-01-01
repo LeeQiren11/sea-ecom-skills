@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://leeqiren11.github.io/sea-ecom-skills/sitemap.xml

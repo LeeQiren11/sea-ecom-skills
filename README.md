@@ -4,6 +4,10 @@
 
 给跨境卖家的 8 款开源客户端，覆盖 9 项业务。可放入支持 `SKILL.md` 的助手，也可以直接运行 Python 脚本。**不想安装？** 打开在线工具箱，选一个问题，先看免费模拟结果。
 
+**价格：** 每月免费 500 点（免绑卡，额度和领取条件以账户页为准）；Starter $9 = 1,200 点，一次性购买，不自动续费；Growth $29 = 4,500 点。[查看定价与用量 →](https://ecom-data-skill-api.onrender.com/pricing) 示例为模拟数据，不是客户实绩；结果仅供人工复核，不保证收益。发布包附 SHA-256 校验。
+
+**Tiếng Việt:** 8 công cụ Python mã nguồn mở cho shop Shopee/TikTok Shop. Chạy quảng cáo có lãi không? Bán 20 áo, ước tính quảng cáo giúp bán thêm 5–10 áo, cần bán thêm 14 áo mới hòa vốn. [Xem ví dụ tiếng Việt →](https://leeqiren11.github.io/sea-ecom-skills/) · [Công cụ trực tuyến](https://ecom-data-skill-api.onrender.com/skills) (mục 02). Giao diện công cụ và trang tài khoản hiện bằng tiếng Trung; bảng giá có tiếng Việt.
+
 > **[¥600 推广预算，为什么只建议投 ¥320？](https://github.com/LeeQiren11/sea-ecom-skills/discussions/1)**
 >
 > TikTok Shop 和 Shopee 共用 65 件水杯，预留 40 件给自然订单后，两个渠道合计只剩 25 件可推广。这个模拟案例建议试投 ¥320，保留 ¥280。工具只给建议，不会自动投放或支付广告费。
